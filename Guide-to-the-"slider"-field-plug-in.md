@@ -27,7 +27,7 @@ All the above parameters can be dynamically be populated with values entered int
 
 **Please note:** the _step_ parameter is related to the field type in your form definition. Integer fields should have integer values for _min_, _max_ and _step_. Decimal fields should have a decimal _step_ value.
 
-# Using the field plug-in on a device
+## Using the field plug-in on a device
 
 For the user of your form, using the slider field plug-in will simply see a slider on the screen.
 
