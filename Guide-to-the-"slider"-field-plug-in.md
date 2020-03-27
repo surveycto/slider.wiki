@@ -1,6 +1,6 @@
 The **slider** field plug-in provides a continuous slider with no markers allowing you to select a numeric value within a given range.
 
-![slider screenshot](/https://github.com/surveycto/slider/blob/master/extras/slider.jpg)
+![slider screenshot](https://github.com/surveycto/slider/blob/master/extras/slider.jpg)
 
 The slider will enable more subjective ratings primarily for a numeric range of values. As slider scales use numbers instead of text, they can easily be used across multiple languages without misinterpretation or mistranslation.
 
