@@ -1,12 +1,12 @@
-The slider field plug-in provides a continuous slider with no markers allowing you to select a numeric value within a given range.
+The **slider** field plug-in provides a continuous slider with no markers allowing you to select a numeric value within a given range.
 
-![Two sliders on one screen](/https://github.com/surveycto/slider/blob/master/extras/slider.jpg)
+![slider screenshot](/https://github.com/surveycto/slider/blob/master/extras/slider.jpg)
 
 The slider will enable more subjective ratings primarily for a numeric range of values. As slider scales use numbers instead of text, they can easily be used across multiple languages without misinterpretation or mistranslation.
 
 Also consider the likert appearance option for [select_one fields](https://docs.surveycto.com/02-designing-forms/01-core-concepts/03h.field-types-select-one.html) as an alternative. However, use the slider field plug-in for wider numeric value ranges, and for ease of use, as it allows the user to slide their finger on screen, or with their mouse cursor, to refine their response.
 
-# Getting Started
+## Getting Started
 
 First, download the [field plug-in zip file](https://github.com/surveycto/slider/blob/master/slider.fieldplugin.zip) from the GitHub repository. An [example form](https://github.com/surveycto/slider/raw/master/extras/example-form/Example%20form%20-%20slider.xlsx) in Excel format is also available for quick testing.
 
@@ -14,10 +14,10 @@ Secondly, you will have to attach the field plug-in zip file to your form, and t
 
 Thirdly, the **slider** field plug-in also requires three parameters to be specified, with a fourth that is optional:
 
-1. **min**- The lowest value in the range of permitted values.
-2. **max**- The greatest value in the range of permitted values.
-3. **step**- The step attribute is a number that specifies the granularity that the value must adhere to. The default is 1 for integer fields and 0.1 for decimal fields.
-4. **display_value** (optional) - use this to display the current value of the slider below the slider.
+1. `min`: The lowest value in the range of permitted values.
+2. `max`: The greatest value in the range of permitted values.
+3. `step`: The step attribute is a number that specifies the granularity that the value must adhere to. The default is 1 for integer fields and 0.1 for decimal fields.
+4. `display_value` (optional) - use this to display the current value of the slider below the slider.
 
 All the above parameters can be dynamically be populated with values entered into fields in the form design. The [product documentation](https://docs.surveycto.com/02-designing-forms/03-advanced-topics/06.using-field-plug-ins.html) has specific instructions on parameters but in the end, your plug-in should be something like the any of following:
 
